@@ -16,14 +16,14 @@ ESP32-S3-LCD-0.85 是一款小巧且高性能的开发板，采用 ESP32-S3（�
 ```text
 .
 ├── example/         # ESP-IDF 和 Arduino 示例程序
-├── Firmware/        # 预编译的出厂及示例固件
+├── firmware/        # 出厂固件和预编译示例
 ├── hardware/        # 硬件设计文件和原理图
 └── assets/          # 文档使用的图片
 ```
 
 ## 快速开始
 
-预编译固件位于 [`Firmware/`](Firmware) 目录。有关开发环境搭建、固件烧录、引脚定义和配置方法，请参考[产品文档](https://docs.waveshare.net/ESP32-S3-LCD-0.85)。
+出厂固件及烧录说明见 [`firmware/`](firmware/)。开发环境搭建和引脚定义请参考[产品文档](https://docs.waveshare.net/ESP32-S3-LCD-0.85)。
 
 ## 参与贡献
 

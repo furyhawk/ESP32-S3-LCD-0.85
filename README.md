@@ -16,14 +16,14 @@ This repository provides sample programs, factory firmware, and hardware design 
 ```text
 .
 ├── example/         # Sample programs for ESP-IDF and Arduino
-├── Firmware/        # Pre-built factory and example firmware
+├── firmware/        # Factory firmware and prebuilt examples
 ├── hardware/        # Hardware design files and schematics
 └── assets/          # Images used in documentation
 ```
 
 ## Getting Started
 
-Pre-built firmware is available in [`Firmware/`](Firmware). For build environments, flashing steps, pin mappings, and configuration, refer to the [documentation page](https://docs.waveshare.com/ESP32-S3-LCD-0.85).
+For factory firmware and flashing instructions, see [`firmware/`](firmware/). For development setup and pin mappings, see the [product documentation](https://docs.waveshare.com/ESP32-S3-LCD-0.85).
 
 ## Contributing
 
